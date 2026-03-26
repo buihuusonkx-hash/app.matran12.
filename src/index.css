@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@media print {
+  /* Ẩn các thành phần không cần thiết khi in */
+  header, footer, div.flex.justify-center, button, textarea, input, select, .lucide {
+    display: none !important;
+  }
+  
+  body {
+    background: white !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    font-family: 'Times New Roman', serif !important;
+  }
+  
+  main {
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  
+  /* Loại bỏ bo góc và shadow khi in */
+  .bg-white, .p-6, .p-8, .p-10, .rounded-\[2\.5rem\], .border, .shadow-2xl, .shadow-xl {
+    padding: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+  }
+  
+  table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    border: 1px solid black !important;
+  }
+  
+  th, td {
+    border: 1px solid black !important;
+    padding: 4px !important;
+    font-size: 10pt !important;
+    color: black !important;
+    background: white !important;
+  }
+
+  /* Cấu hình khổ giấy ngang */
+  @page {
+    size: landscape;
+    margin: 1cm;
+  }
+}
